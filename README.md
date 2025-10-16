@@ -6,3 +6,6 @@
 - 👩‍🏫 Actualmente experimentando en: [MyBuddy](https://github.com/mgarridoch/MyBuddy)
 - ⚡ Me apasiona la los sistemas ubicuos, la IA, la innovación y la relacion entre la tecnología y la psicología.
 - 📫 ¿Quieres contactarme? [LinkedIn](https://www.linkedin.com/in/mart%C3%ADn-garrido-chiesa-30227a32b/)
+
+### Lenguajes y Herramientas:
+[![My Skills](https://skillicons.dev/icons?i=androidstudio,arduino,cs,cpp,css,docker,godot,html,js,mongodb,mysql,nextjs,nodejs,ps,php,postgres,pr,py,qt,react,supabase,tailwind,ts,unity,unreal,vite)](https://skillicons.dev)
